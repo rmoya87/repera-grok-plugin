@@ -1,0 +1,40 @@
+{
+  "name": "repera",
+  "version": "1.0.0",
+  "description": "Official Repera connector: let your AI assistant read your training history, calendar and progress in Repera, and plan or edit workouts and programs (iPhone, Apple Watch, Android, Wear OS).",
+  "author": {
+    "name": "Ramón Moya Romero"
+  },
+  "homepage": "https://repera.app",
+  "license": "MIT",
+  "keywords": [
+    "repera",
+    "fitness",
+    "training",
+    "workout",
+    "running",
+    "cycling",
+    "strength",
+    "hyrox",
+    "crossfit",
+    "health",
+    "mcp"
+  ],
+  "logo": "assets/logo.png",
+  "skills": "skills/",
+  "mcpServers": "mcp.json",
+  "variables": {
+    "type": "object",
+    "properties": {
+      "REPERA_TOKEN": {
+        "type": "string",
+        "title": "Repera access token",
+        "description": "Personal access token (starts with rep_ai_). Create it in the Repera app: Settings → Connect your AI, or at https://repera.app/ai/ . Revoke it any time from the same screen."
+      }
+    },
+    "required": [
+      "REPERA_TOKEN"
+    ]
+  },
+  "repository": "https://github.com/rmoya87/repera-grok-plugin"
+}
