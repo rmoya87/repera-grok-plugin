@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "repera": {
+      "url": "https://uvzgujlrqohreoucirms.supabase.co/functions/v1/repera-mcp",
+      "headers": {
+        "Authorization": "Bearer ${REPERA_TOKEN}"
+      }
+    }
+  }
+}
